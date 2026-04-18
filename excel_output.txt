@@ -1,0 +1,347 @@
+
+--- Sheet: 1. Simply Supported UDL ---
+B2: Formula: INPUTS
+B4: Formula: w (kN/m)
+G4: Formula: L (m)
+L4: Formula: j2
+B5: Formula: 20
+G5: Formula: 8
+L5: Formula: 2
+B8: Formula: EI (N-mm2)
+B9: Formula: =3.15*10^12
+C43: Formula: Step 1a - Find the equation for V, as x changes. (Note that equation ends when x = L)
+E44: Formula: x
+F44: Formula: V*
+E45: Formula: (m)
+F45: Formula: (KN)
+D46: Formula: x1
+E46: Formula: 0
+F46: Formula: =$B$5*($G$5/2-E46)
+D47: Formula: x2
+E47: Formula: =E46+$G$5/10
+F47: Formula: =$B$5*($G$5/2-E47)
+D48: Formula: x3
+E48: Formula: =E47+$G$5/10
+F48: Formula: =$B$5*($G$5/2-E48)
+D49: Formula: x4
+E49: Formula: =E48+$G$5/10
+F49: Formula: =$B$5*($G$5/2-E49)
+D50: Formula: x5
+E50: Formula: =E49+$G$5/10
+F50: Formula: =$B$5*($G$5/2-E50)
+D51: Formula: x6
+E51: Formula: =E50+$G$5/10
+F51: Formula: =$B$5*($G$5/2-E51)
+D52: Formula: x7
+E52: Formula: =E51+$G$5/10
+F52: Formula: =$B$5*($G$5/2-E52)
+D53: Formula: x8
+E53: Formula: =E52+$G$5/10
+F53: Formula: =$B$5*($G$5/2-E53)
+D54: Formula: x9
+E54: Formula: =E53+$G$5/10
+F54: Formula: =$B$5*($G$5/2-E54)
+D55: Formula: x10
+E55: Formula: =E54+$G$5/10
+F55: Formula: =$B$5*($G$5/2-E55)
+D56: Formula: x11
+E56: Formula: =E55+$G$5/10
+F56: Formula: =$B$5*($G$5/2-E56)
+C64: Formula: Step 2a - Find the equation for M, as x changes. (Note that equation ends when x = L)
+D66: Formula: x
+E66: Formula: M*
+D67: Formula: (m)
+E67: Formula: (Kn-m)
+C68: Formula: x1
+D68: Formula: 0
+E68: Formula: =$B$5*D68/2*($G$58)*-1
+C69: Formula: x2
+D69: Formula: =D68+$G$5/10
+E69: Formula: =$B$5*D69/2*($G$5-D69)*-1
+C70: Formula: x3
+D70: Formula: =D69+$G$5/10
+E70: Formula: =$B$5*D70/2*($G$5-D70)*-1
+C71: Formula: x4
+D71: Formula: =D70+$G$5/10
+E71: Formula: =$B$5*D71/2*($G$5-D71)*-1
+C72: Formula: x5
+D72: Formula: =D71+$G$5/10
+E72: Formula: =$B$5*D72/2*($G$5-D72)*-1
+C73: Formula: x6
+D73: Formula: =D72+$G$5/10
+E73: Formula: =$B$5*D73/2*($G$5-D73)*-1
+C74: Formula: x7
+D74: Formula: =D73+$G$5/10
+E74: Formula: =$B$5*D74/2*($G$5-D74)*-1
+C75: Formula: x8
+D75: Formula: =D74+$G$5/10
+E75: Formula: =$B$5*D75/2*($G$5-D75)*-1
+C76: Formula: x9
+D76: Formula: =D75+$G$5/10
+E76: Formula: =$B$5*D76/2*($G$5-D76)*-1
+C77: Formula: x10
+D77: Formula: =D76+$G$5/10
+E77: Formula: =$B$5*D77/2*($G$5-D77)*-1
+C78: Formula: x11
+D78: Formula: =D77+$G$5/10
+E78: Formula: =$B$5*D78/2*($G$5-D78)*-1
+C92: Formula: Step 3a - Find the equation for "deflection", as x changes. (Note that equation ends when x = L)
+G94: Formula: Note#01, we have to conert "EI" value in (Kn-m2) as this value is in (N-mm2)
+G95: Formula: s0, devide "EI" value by (1000^3) in calculations
+D96: Formula: x
+E96: Formula: delta
+G96: Formula: Note#02, we put a '-' sign in front of "delta" for the equations. 
+D97: Formula: (m)
+E97: Formula: (mm)
+G97: Formula: We also multiply number by j2 & by 1000 to convert in (mm)
+C98: Formula: x1
+D98: Formula: 0
+E98: Formula: =-$B$5*D98/(24*$B$9/1000^3)*($G$5^3-2*$G$5*D98^2+D98^3)*$L$5*1000
+C99: Formula: x2
+D99: Formula: =D98+$G$5/10
+E99: Formula: =-$B$5*D99/(24*$B$9/1000^3)*($G$5^3-2*$G$5*D99^2+D99^3)*$L$5*1000
+C100: Formula: x3
+D100: Formula: =D99+$G$5/10
+E100: Formula: =-$B$5*D100/(24*$B$9/1000^3)*($G$5^3-2*$G$5*D100^2+D100^3)*$L$5*1000
+C101: Formula: x4
+D101: Formula: =D100+$G$5/10
+E101: Formula: =-$B$5*D101/(24*$B$9/1000^3)*($G$5^3-2*$G$5*D101^2+D101^3)*$L$5*1000
+C102: Formula: x5
+D102: Formula: =D101+$G$5/10
+E102: Formula: =-$B$5*D102/(24*$B$9/1000^3)*($G$5^3-2*$G$5*D102^2+D102^3)*$L$5*1000
+C103: Formula: x6
+D103: Formula: =D102+$G$5/10
+E103: Formula: =-$B$5*D103/(24*$B$9/1000^3)*($G$5^3-2*$G$5*D103^2+D103^3)*$L$5*1000
+C104: Formula: x7
+D104: Formula: =D103+$G$5/10
+E104: Formula: =-$B$5*D104/(24*$B$9/1000^3)*($G$5^3-2*$G$5*D104^2+D104^3)*$L$5*1000
+C105: Formula: x8
+D105: Formula: =D104+$G$5/10
+E105: Formula: =-$B$5*D105/(24*$B$9/1000^3)*($G$5^3-2*$G$5*D105^2+D105^3)*$L$5*1000
+C106: Formula: x9
+D106: Formula: =D105+$G$5/10
+E106: Formula: =-$B$5*D106/(24*$B$9/1000^3)*($G$5^3-2*$G$5*D106^2+D106^3)*$L$5*1000
+C107: Formula: x10
+D107: Formula: =D106+$G$5/10
+E107: Formula: =-$B$5*D107/(24*$B$9/1000^3)*($G$5^3-2*$G$5*D107^2+D107^3)*$L$5*1000
+C108: Formula: x11
+D108: Formula: =D107+$G$5/10
+E108: Formula: =-$B$5*D108/(24*$B$9/1000^3)*($G$5^3-2*$G$5*D108^2+D108^3)*$L$5*1000
+
+--- Sheet: 2. Two unequal Span Equal UDL ---
+B4: Formula: w (kN/m)
+F4: Formula: (SPAN #01)
+I4: Formula: L 1 :
+N4: Formula: j2 (input)
+B5: Formula: 28.86
+I5: Formula: 4
+J5: Formula: (m)
+N5: Formula: 4
+F7: Formula: (SPAN #02)
+I7: Formula: L 2 :
+B8: Formula: EI (N-mm2)
+I8: Formula: 5
+J8: Formula: (m)
+B9: Formula: =3.15*10^12
+G9: Formula:  
+I9: Formula: 7
+F11: Formula: TOTAL LENGHT (L) =
+I11: Formula: =I5+I8
+J11: Formula: (m)
+V28: Formula:                                                                          
+C32: Formula: Step 0 - Calculate reactions based on inputs
+C34: Formula: M1 =
+D34: Formula: =-((B$5*I$8^3)+(B$5*I$5^3))/(8*(I$5+I$8))
+E34: Formula: kN-m
+D36: Formula: R1 =
+E36: Formula: =(D$34/I$5)+((B$5*I$5)/2)
+F36: Formula: kn
+D37: Formula: R2 =
+E37: Formula: =(B$5*I$5)+(B$5*I$8)-E$36-E$38
+F37: Formula: kn
+D38: Formula: R3 =
+E38: Formula: =(D$34/I$8)+((B$5*I$8)/2)
+F38: Formula: kn
+C46: Formula: Step 1a - Find the equation for V, as x changes. (Note that equation ends when x = L)
+E47: Formula: x
+F47: Formula: V*
+E48: Formula: (m)
+F48: Formula: (kn)
+D49: Formula: x1
+E49: Formula: =0
+F49: Formula: =IF(E49=0,$E$36,IF(E49=$I$11,($E$36+$E$37)-$B$5*$I$11,IF(AND(E49=$I$5,E48-$I$5<0),$E$36-$B$5*$I$5,IF(AND(E49=$I$5,E50-$I$5>0),($E$36+$E$37)-($B$5*$I$5),IF(E49<$I$5,$E$36-$B$5*E49,($E$36+$E$37)-$B$5*E49)))))
+H49: Formula: Note, we need to divide V*/1000 for units
+D50: Formula: x2
+E50: Formula: =IF(E49=0,E49+$I$11/10,IF(AND(ABS(E49-$I$5)<=$I$11/10,E49-$I$5<0),$I$5,IF(AND(E49-$I$5=0,ABS(E48-$I$5)<=$I$11/10,E48<>E49),$I$5,IF(ABS(E49-$I$11)<$I$11/10,$I$11,E49+$I$11/10))))
+F50: Formula: =IF(E50=0,$E$36,IF(E50=$I$11,($E$36+$E$37)-$B$5*$I$11,IF(AND(E50=$I$5,E49-$I$5<0),$E$36-$B$5*$I$5,IF(AND(E50=$I$5,E51-$I$5>0),($E$36+$E$37)-($B$5*$I$5),IF(E50<$I$5,$E$36-$B$5*E50,($E$36+$E$37)-$B$5*E50)))))
+D51: Formula: x3
+E51: Formula: =IF(E50=0,E50+$I$11/10,IF(AND(ABS(E50-$I$5)<=$I$11/10,E50-$I$5<0),$I$5,IF(AND(E50-$I$5=0,ABS(E49-$I$5)<=$I$11/10,E49<>E50),$I$5,IF(ABS(E50-$I$11)<$I$11/10,$I$11,E50+$I$11/10))))
+F51: Formula: =IF(E51=0,$E$36,IF(E51=$I$11,($E$36+$E$37)-$B$5*$I$11,IF(AND(E51=$I$5,E50-$I$5<0),$E$36-$B$5*$I$5,IF(AND(E51=$I$5,E52-$I$5>0),($E$36+$E$37)-($B$5*$I$5),IF(E51<$I$5,$E$36-$B$5*E51,($E$36+$E$37)-$B$5*E51)))))
+D52: Formula: x4
+E52: Formula: =IF(E51=0,E51+$I$11/10,IF(AND(ABS(E51-$I$5)<=$I$11/10,E51-$I$5<0),$I$5,IF(AND(E51-$I$5=0,ABS(E50-$I$5)<=$I$11/10,E50<>E51),$I$5,IF(ABS(E51-$I$11)<$I$11/10,$I$11,E51+$I$11/10))))
+F52: Formula: =IF(E52=0,$E$36,IF(E52=$I$11,($E$36+$E$37)-$B$5*$I$11,IF(AND(E52=$I$5,E51-$I$5<0),$E$36-$B$5*$I$5,IF(AND(E52=$I$5,E53-$I$5>0),($E$36+$E$37)-($B$5*$I$5),IF(E52<$I$5,$E$36-$B$5*E52,($E$36+$E$37)-$B$5*E52)))))
+D53: Formula: x5
+E53: Formula: =IF(E52=0,E52+$I$11/10,IF(AND(ABS(E52-$I$5)<=$I$11/10,E52-$I$5<0),$I$5,IF(AND(E52-$I$5=0,ABS(E51-$I$5)<=$I$11/10,E51<>E52),$I$5,IF(ABS(E52-$I$11)<$I$11/10,$I$11,E52+$I$11/10))))
+F53: Formula: =IF(E53=0,$E$36,IF(E53=$I$11,($E$36+$E$37)-$B$5*$I$11,IF(AND(E53=$I$5,E52-$I$5<0),$E$36-$B$5*$I$5,IF(AND(E53=$I$5,E54-$I$5>0),($E$36+$E$37)-($B$5*$I$5),IF(E53<$I$5,$E$36-$B$5*E53,($E$36+$E$37)-$B$5*E53)))))
+D54: Formula: x6
+E54: Formula: =IF(E53=0,E53+$I$11/10,IF(AND(ABS(E53-$I$5)<=$I$11/10,E53-$I$5<0),$I$5,IF(AND(E53-$I$5=0,ABS(E52-$I$5)<=$I$11/10,E52<>E53),$I$5,IF(ABS(E53-$I$11)<$I$11/10,$I$11,E53+$I$11/10))))
+F54: Formula: =IF(E54=0,$E$36,IF(E54=$I$11,($E$36+$E$37)-$B$5*$I$11,IF(AND(E54=$I$5,E53-$I$5<0),$E$36-$B$5*$I$5,IF(AND(E54=$I$5,E55-$I$5>0),($E$36+$E$37)-($B$5*$I$5),IF(E54<$I$5,$E$36-$B$5*E54,($E$36+$E$37)-$B$5*E54)))))
+D55: Formula: x7
+E55: Formula: =IF(E54=0,E54+$I$11/10,IF(AND(ABS(E54-$I$5)<=$I$11/10,E54-$I$5<0),$I$5,IF(AND(E54-$I$5=0,ABS(E53-$I$5)<=$I$11/10,E53<>E54),$I$5,IF(ABS(E54-$I$11)<$I$11/10,$I$11,E54+$I$11/10))))
+F55: Formula: =IF(E55=0,$E$36,IF(E55=$I$11,($E$36+$E$37)-$B$5*$I$11,IF(AND(E55=$I$5,E54-$I$5<0),$E$36-$B$5*$I$5,IF(AND(E55=$I$5,E56-$I$5>0),($E$36+$E$37)-($B$5*$I$5),IF(E55<$I$5,$E$36-$B$5*E55,($E$36+$E$37)-$B$5*E55)))))
+D56: Formula: x8
+E56: Formula: =IF(E55=0,E55+$I$11/10,IF(AND(ABS(E55-$I$5)<=$I$11/10,E55-$I$5<0),$I$5,IF(AND(E55-$I$5=0,ABS(E54-$I$5)<=$I$11/10,E54<>E55),$I$5,IF(ABS(E55-$I$11)<$I$11/10,$I$11,E55+$I$11/10))))
+F56: Formula: =IF(E56=0,$E$36,IF(E56=$I$11,($E$36+$E$37)-$B$5*$I$11,IF(AND(E56=$I$5,E55-$I$5<0),$E$36-$B$5*$I$5,IF(AND(E56=$I$5,E57-$I$5>0),($E$36+$E$37)-($B$5*$I$5),IF(E56<$I$5,$E$36-$B$5*E56,($E$36+$E$37)-$B$5*E56)))))
+D57: Formula: x9
+E57: Formula: =IF(E56=0,E56+$I$11/10,IF(AND(ABS(E56-$I$5)<=$I$11/10,E56-$I$5<0),$I$5,IF(AND(E56-$I$5=0,ABS(E55-$I$5)<=$I$11/10,E55<>E56),$I$5,IF(ABS(E56-$I$11)<$I$11/10,$I$11,E56+$I$11/10))))
+F57: Formula: =IF(E57=0,$E$36,IF(E57=$I$11,($E$36+$E$37)-$B$5*$I$11,IF(AND(E57=$I$5,E56-$I$5<0),$E$36-$B$5*$I$5,IF(AND(E57=$I$5,E58-$I$5>0),($E$36+$E$37)-($B$5*$I$5),IF(E57<$I$5,$E$36-$B$5*E57,($E$36+$E$37)-$B$5*E57)))))
+D58: Formula: x10
+E58: Formula: =IF(E57=0,E57+$I$11/10,IF(AND(ABS(E57-$I$5)<=$I$11/10,E57-$I$5<0),$I$5,IF(AND(E57-$I$5=0,ABS(E56-$I$5)<=$I$11/10,E56<>E57),$I$5,IF(ABS(E57-$I$11)<$I$11/10,$I$11,E57+$I$11/10))))
+F58: Formula: =IF(E58=0,$E$36,IF(E58=$I$11,($E$36+$E$37)-$B$5*$I$11,IF(AND(E58=$I$5,E57-$I$5<0),$E$36-$B$5*$I$5,IF(AND(E58=$I$5,E59-$I$5>0),($E$36+$E$37)-($B$5*$I$5),IF(E58<$I$5,$E$36-$B$5*E58,($E$36+$E$37)-$B$5*E58)))))
+D59: Formula: x11
+E59: Formula: =IF(E58=0,E58+$I$11/10,IF(AND(ABS(E58-$I$5)<=$I$11/10,E58-$I$5<0),$I$5,IF(AND(E58-$I$5=0,ABS(E57-$I$5)<=$I$11/10,E57<>E58),$I$5,IF(ABS(E58-$I$11)<$I$11/10,$I$11,E58+$I$11/10))))
+F59: Formula: =IF(E59=0,$E$36,IF(E59=$I$11,($E$36+$E$37)-$B$5*$I$11,IF(AND(E59=$I$5,E58-$I$5<0),$E$36-$B$5*$I$5,IF(AND(E59=$I$5,E60-$I$5>0),($E$36+$E$37)-($B$5*$I$5),IF(E59<$I$5,$E$36-$B$5*E59,($E$36+$E$37)-$B$5*E59)))))
+D60: Formula: x12
+E60: Formula: =IF(E59=0,E59+$I$11/10,IF(AND(ABS(E59-$I$5)<=$I$11/10,E59-$I$5<0),$I$5,IF(AND(E59-$I$5=0,ABS(E58-$I$5)<=$I$11/10,E58<>E59),$I$5,IF(ABS(E59-$I$11)<$I$11/10,$I$11,E59+$I$11/10))))
+F60: Formula: =IF(E60=0,$E$36,IF(E60=$I$11,($E$36+$E$37)-$B$5*$I$11,IF(AND(E60=$I$5,E59-$I$5<0),$E$36-$B$5*$I$5,IF(AND(E60=$I$5,E61-$I$5>0),($E$36+$E$37)-($B$5*$I$5),IF(E60<$I$5,$E$36-$B$5*E60,($E$36+$E$37)-$B$5*E60)))))
+D61: Formula: x13
+E61: Formula: =IF(E60=0,E60+$I$11/10,IF(AND(ABS(E60-$I$5)<=$I$11/10,E60-$I$5<0),$I$5,IF(AND(E60-$I$5=0,ABS(E59-$I$5)<=$I$11/10,E59<>E60),$I$5,IF(ABS(E60-$I$11)<$I$11/10,$I$11,E60+$I$11/10))))
+F61: Formula: =IF(E61=0,$E$36,IF(E61=$I$11,($E$36+$E$37)-$B$5*$I$11,IF(AND(E61=$I$5,E60-$I$5<0),$E$36-$B$5*$I$5,IF(AND(E61=$I$5,E62-$I$5>0),($E$36+$E$37)-($B$5*$I$5),IF(E61<$I$5,$E$36-$B$5*E61,($E$36+$E$37)-$B$5*E61)))))
+C74: Formula: Step 1b - Find maximum Values of V* and location
+C76: Formula: V*max
+D76: Formula: =MAX(ABS(MIN(F49:F61)),ABS(MAX(F49:F61)))
+E76: Formula: kN
+C79: Formula: Step 2a - Find the equation for M, as x changes. (Note that equation ends when x = L)
+E81: Formula: x
+F81: Formula: M*
+E82: Formula: (m)
+F82: Formula: (kn-m)
+D83: Formula: x1
+E83: Formula: =0
+F83: Formula: =ROUND(IF(OR(E83=0,E83=$I$11),0,IF(E83<$I$5,-($E$36*E83-0.5*$B$5*((E83)^2)),IF(E83>$I$5,-(($E$36*E83+$E$37*(E83-$I$5))-(0.5*$B$5*((E83)^2))),-($E$36*$I$5-(0.5*$B$5*(($I$5)^2)))))),2)
+D84: Formula: x2
+E84: Formula: =IF(E83=0,E83+$I$11/10,IF(AND(ABS(E83-$I$5)<=$I$11/10,E83-$I$5<0),$I$5,IF(AND(E83<$I$5,E83<>$E$36/$B$5,E82<>$E$36/$B$5,ABS(E83-$E$36/$B$5)<=$I$11/10),$E$36/$B$5,IF(ABS(E83-$I$11)<$I$11/10,$I$11,IF(AND(E83>$I$5,E83<>$I$11-($E$38/$B$5),E82<>$I$11-($E$38/$B$5),ABS(E83-($I$11-($E$38/$B$5)))<$I$11/10),$I$11-($E$38/$B$5),IF(OR(E83=$E$36/$B$5,E83=$I$11-($E$38/$B$5)),E82+$I$11/10,E83+$I$11/10))))))
+F84: Formula: =ROUND(IF(OR(E84=0,E84=$I$11),0,IF(E84<$I$5,-($E$36*E84-0.5*$B$5*((E84)^2)),IF(E84>$I$5,-(($E$36*E84+$E$37*(E84-$I$5))-(0.5*$B$5*((E84)^2))),-($E$36*$I$5-(0.5*$B$5*(($I$5)^2)))))),2)
+D85: Formula: x3
+E85: Formula: =IF(E84=0,E84+$I$11/10,IF(AND(ABS(E84-$I$5)<=$I$11/10,E84-$I$5<0),$I$5,IF(AND(E84<$I$5,E84<>$E$36/$B$5,E83<>$E$36/$B$5,ABS(E84-$E$36/$B$5)<=$I$11/10),$E$36/$B$5,IF(ABS(E84-$I$11)<$I$11/10,$I$11,IF(AND(E84>$I$5,E84<>$I$11-($E$38/$B$5),E83<>$I$11-($E$38/$B$5),ABS(E84-($I$11-($E$38/$B$5)))<$I$11/10),$I$11-($E$38/$B$5),IF(OR(E84=$E$36/$B$5,E84=$I$11-($E$38/$B$5)),E83+$I$11/10,E84+$I$11/10))))))
+F85: Formula: =ROUND(IF(OR(E85=0,E85=$I$11),0,IF(E85<$I$5,-($E$36*E85-0.5*$B$5*((E85)^2)),IF(E85>$I$5,-(($E$36*E85+$E$37*(E85-$I$5))-(0.5*$B$5*((E85)^2))),-($E$36*$I$5-(0.5*$B$5*(($I$5)^2)))))),2)
+D86: Formula: x4
+E86: Formula: =IF(E85=0,E85+$I$11/10,IF(AND(ABS(E85-$I$5)<=$I$11/10,E85-$I$5<0),$I$5,IF(AND(E85<$I$5,E85<>$E$36/$B$5,E84<>$E$36/$B$5,ABS(E85-$E$36/$B$5)<=$I$11/10),$E$36/$B$5,IF(ABS(E85-$I$11)<$I$11/10,$I$11,IF(AND(E85>$I$5,E85<>$I$11-($E$38/$B$5),E84<>$I$11-($E$38/$B$5),ABS(E85-($I$11-($E$38/$B$5)))<$I$11/10),$I$11-($E$38/$B$5),IF(OR(E85=$E$36/$B$5,E85=$I$11-($E$38/$B$5)),E84+$I$11/10,E85+$I$11/10))))))
+F86: Formula: =ROUND(IF(OR(E86=0,E86=$I$11),0,IF(E86<$I$5,-($E$36*E86-0.5*$B$5*((E86)^2)),IF(E86>$I$5,-(($E$36*E86+$E$37*(E86-$I$5))-(0.5*$B$5*((E86)^2))),-($E$36*$I$5-(0.5*$B$5*(($I$5)^2)))))),2)
+AJ86: Formula:  
+D87: Formula: x5
+E87: Formula: =IF(E86=0,E86+$I$11/10,IF(AND(ABS(E86-$I$5)<=$I$11/10,E86-$I$5<0),$I$5,IF(AND(E86<$I$5,E86<>$E$36/$B$5,E85<>$E$36/$B$5,ABS(E86-$E$36/$B$5)<=$I$11/10),$E$36/$B$5,IF(ABS(E86-$I$11)<$I$11/10,$I$11,IF(AND(E86>$I$5,E86<>$I$11-($E$38/$B$5),E85<>$I$11-($E$38/$B$5),ABS(E86-($I$11-($E$38/$B$5)))<$I$11/10),$I$11-($E$38/$B$5),IF(OR(E86=$E$36/$B$5,E86=$I$11-($E$38/$B$5)),E85+$I$11/10,E86+$I$11/10))))))
+F87: Formula: =ROUND(IF(OR(E87=0,E87=$I$11),0,IF(E87<$I$5,-($E$36*E87-0.5*$B$5*((E87)^2)),IF(E87>$I$5,-(($E$36*E87+$E$37*(E87-$I$5))-(0.5*$B$5*((E87)^2))),-($E$36*$I$5-(0.5*$B$5*(($I$5)^2)))))),2)
+D88: Formula: x6
+E88: Formula: =IF(E87=0,E87+$I$11/10,IF(AND(ABS(E87-$I$5)<=$I$11/10,E87-$I$5<0),$I$5,IF(AND(E87<$I$5,E87<>$E$36/$B$5,E86<>$E$36/$B$5,ABS(E87-$E$36/$B$5)<=$I$11/10),$E$36/$B$5,IF(ABS(E87-$I$11)<$I$11/10,$I$11,IF(AND(E87>$I$5,E87<>$I$11-($E$38/$B$5),E86<>$I$11-($E$38/$B$5),ABS(E87-($I$11-($E$38/$B$5)))<$I$11/10),$I$11-($E$38/$B$5),IF(OR(E87=$E$36/$B$5,E87=$I$11-($E$38/$B$5)),E86+$I$11/10,E87+$I$11/10))))))
+F88: Formula: =ROUND(IF(OR(E88=0,E88=$I$11),0,IF(E88<$I$5,-($E$36*E88-0.5*$B$5*((E88)^2)),IF(E88>$I$5,-(($E$36*E88+$E$37*(E88-$I$5))-(0.5*$B$5*((E88)^2))),-($E$36*$I$5-(0.5*$B$5*(($I$5)^2)))))),2)
+D89: Formula: x7
+E89: Formula: =IF(E88=0,E88+$I$11/10,IF(AND(ABS(E88-$I$5)<=$I$11/10,E88-$I$5<0),$I$5,IF(AND(E88<$I$5,E88<>$E$36/$B$5,E87<>$E$36/$B$5,ABS(E88-$E$36/$B$5)<=$I$11/10),$E$36/$B$5,IF(ABS(E88-$I$11)<$I$11/10,$I$11,IF(AND(E88>$I$5,E88<>$I$11-($E$38/$B$5),E87<>$I$11-($E$38/$B$5),ABS(E88-($I$11-($E$38/$B$5)))<$I$11/10),$I$11-($E$38/$B$5),IF(OR(E88=$E$36/$B$5,E88=$I$11-($E$38/$B$5)),E87+$I$11/10,E88+$I$11/10))))))
+F89: Formula: =ROUND(IF(OR(E89=0,E89=$I$11),0,IF(E89<$I$5,-($E$36*E89-0.5*$B$5*((E89)^2)),IF(E89>$I$5,-(($E$36*E89+$E$37*(E89-$I$5))-(0.5*$B$5*((E89)^2))),-($E$36*$I$5-(0.5*$B$5*(($I$5)^2)))))),2)
+D90: Formula: x8
+E90: Formula: =IF(E89=0,E89+$I$11/10,IF(AND(ABS(E89-$I$5)<=$I$11/10,E89-$I$5<0),$I$5,IF(AND(E89<$I$5,E89<>$E$36/$B$5,E88<>$E$36/$B$5,ABS(E89-$E$36/$B$5)<=$I$11/10),$E$36/$B$5,IF(ABS(E89-$I$11)<$I$11/10,$I$11,IF(AND(E89>$I$5,E89<>$I$11-($E$38/$B$5),E88<>$I$11-($E$38/$B$5),ABS(E89-($I$11-($E$38/$B$5)))<$I$11/10),$I$11-($E$38/$B$5),IF(OR(E89=$E$36/$B$5,E89=$I$11-($E$38/$B$5)),E88+$I$11/10,E89+$I$11/10))))))
+F90: Formula: =ROUND(IF(OR(E90=0,E90=$I$11),0,IF(E90<$I$5,-($E$36*E90-0.5*$B$5*((E90)^2)),IF(E90>$I$5,-(($E$36*E90+$E$37*(E90-$I$5))-(0.5*$B$5*((E90)^2))),-($E$36*$I$5-(0.5*$B$5*(($I$5)^2)))))),2)
+D91: Formula: x9
+E91: Formula: =IF(E90=0,E90+$I$11/10,IF(AND(ABS(E90-$I$5)<=$I$11/10,E90-$I$5<0),$I$5,IF(AND(E90<$I$5,E90<>$E$36/$B$5,E89<>$E$36/$B$5,ABS(E90-$E$36/$B$5)<=$I$11/10),$E$36/$B$5,IF(ABS(E90-$I$11)<$I$11/10,$I$11,IF(AND(E90>$I$5,E90<>$I$11-($E$38/$B$5),E89<>$I$11-($E$38/$B$5),ABS(E90-($I$11-($E$38/$B$5)))<$I$11/10),$I$11-($E$38/$B$5),IF(OR(E90=$E$36/$B$5,E90=$I$11-($E$38/$B$5)),E89+$I$11/10,E90+$I$11/10))))))
+F91: Formula: =ROUND(IF(OR(E91=0,E91=$I$11),0,IF(E91<$I$5,-($E$36*E91-0.5*$B$5*((E91)^2)),IF(E91>$I$5,-(($E$36*E91+$E$37*(E91-$I$5))-(0.5*$B$5*((E91)^2))),-($E$36*$I$5-(0.5*$B$5*(($I$5)^2)))))),2)
+D92: Formula: x10
+E92: Formula: =IF(E91=0,E91+$I$11/10,IF(AND(ABS(E91-$I$5)<=$I$11/10,E91-$I$5<0),$I$5,IF(AND(E91<$I$5,E91<>$E$36/$B$5,E90<>$E$36/$B$5,ABS(E91-$E$36/$B$5)<=$I$11/10),$E$36/$B$5,IF(ABS(E91-$I$11)<$I$11/10,$I$11,IF(AND(E91>$I$5,E91<>$I$11-($E$38/$B$5),E90<>$I$11-($E$38/$B$5),ABS(E91-($I$11-($E$38/$B$5)))<$I$11/10),$I$11-($E$38/$B$5),IF(OR(E91=$E$36/$B$5,E91=$I$11-($E$38/$B$5)),E90+$I$11/10,E91+$I$11/10))))))
+F92: Formula: =ROUND(IF(OR(E92=0,E92=$I$11),0,IF(E92<$I$5,-($E$36*E92-0.5*$B$5*((E92)^2)),IF(E92>$I$5,-(($E$36*E92+$E$37*(E92-$I$5))-(0.5*$B$5*((E92)^2))),-($E$36*$I$5-(0.5*$B$5*(($I$5)^2)))))),2)
+D93: Formula: x11
+E93: Formula: =IF(E92=0,E92+$I$11/10,IF(AND(ABS(E92-$I$5)<=$I$11/10,E92-$I$5<0),$I$5,IF(AND(E92<$I$5,E92<>$E$36/$B$5,E91<>$E$36/$B$5,ABS(E92-$E$36/$B$5)<=$I$11/10),$E$36/$B$5,IF(ABS(E92-$I$11)<$I$11/10,$I$11,IF(AND(E92>$I$5,E92<>$I$11-($E$38/$B$5),E91<>$I$11-($E$38/$B$5),ABS(E92-($I$11-($E$38/$B$5)))<$I$11/10),$I$11-($E$38/$B$5),IF(OR(E92=$E$36/$B$5,E92=$I$11-($E$38/$B$5)),E91+$I$11/10,E92+$I$11/10))))))
+F93: Formula: =ROUND(IF(OR(E93=0,E93=$I$11),0,IF(E93<$I$5,-($E$36*E93-0.5*$B$5*((E93)^2)),IF(E93>$I$5,-(($E$36*E93+$E$37*(E93-$I$5))-(0.5*$B$5*((E93)^2))),-($E$36*$I$5-(0.5*$B$5*(($I$5)^2)))))),2)
+D94: Formula: x12
+E94: Formula: =IF(E93=0,E93+$I$11/10,IF(AND(ABS(E93-$I$5)<=$I$11/10,E93-$I$5<0),$I$5,IF(AND(E93<$I$5,E93<>$E$36/$B$5,E92<>$E$36/$B$5,ABS(E93-$E$36/$B$5)<=$I$11/10),$E$36/$B$5,IF(ABS(E93-$I$11)<$I$11/10,$I$11,IF(AND(E93>$I$5,E93<>$I$11-($E$38/$B$5),E92<>$I$11-($E$38/$B$5),ABS(E93-($I$11-($E$38/$B$5)))<$I$11/10),$I$11-($E$38/$B$5),IF(OR(E93=$E$36/$B$5,E93=$I$11-($E$38/$B$5)),E92+$I$11/10,E93+$I$11/10))))))
+F94: Formula: =ROUND(IF(OR(E94=0,E94=$I$11),0,IF(E94<$I$5,-($E$36*E94-0.5*$B$5*((E94)^2)),IF(E94>$I$5,-(($E$36*E94+$E$37*(E94-$I$5))-(0.5*$B$5*((E94)^2))),-($E$36*$I$5-(0.5*$B$5*(($I$5)^2)))))),2)
+D95: Formula: X1 max
+E95: Formula: =IF(E94=0,E94+$I$11/10,IF(AND(ABS(E94-$I$5)<=$I$11/10,E94-$I$5<0),$I$5,IF(AND(E94<$I$5,E94<>$E$36/$B$5,E93<>$E$36/$B$5,ABS(E94-$E$36/$B$5)<=$I$11/10),$E$36/$B$5,IF(ABS(E94-$I$11)<$I$11/10,$I$11,IF(AND(E94>$I$5,E94<>$I$11-($E$38/$B$5),E93<>$I$11-($E$38/$B$5),ABS(E94-($I$11-($E$38/$B$5)))<$I$11/10),$I$11-($E$38/$B$5),IF(OR(E94=$E$36/$B$5,E94=$I$11-($E$38/$B$5)),E93+$I$11/10,E94+$I$11/10))))))
+F95: Formula: =ROUND(IF(OR(E95=0,E95=$I$11),0,IF(E95<$I$5,-($E$36*E95-0.5*$B$5*((E95)^2)),IF(E95>$I$5,-(($E$36*E95+$E$37*(E95-$I$5))-(0.5*$B$5*((E95)^2))),-($E$36*$I$5-(0.5*$B$5*(($I$5)^2)))))),2)
+D96: Formula: X2 max
+E96: Formula: =IF(E95=0,E95+$I$11/10,IF(AND(ABS(E95-$I$5)<=$I$11/10,E95-$I$5<0),$I$5,IF(AND(E95<$I$5,E95<>$E$36/$B$5,E94<>$E$36/$B$5,ABS(E95-$E$36/$B$5)<=$I$11/10),$E$36/$B$5,IF(ABS(E95-$I$11)<$I$11/10,$I$11,IF(AND(E95>$I$5,E95<>$I$11-($E$38/$B$5),E94<>$I$11-($E$38/$B$5),ABS(E95-($I$11-($E$38/$B$5)))<$I$11/10),$I$11-($E$38/$B$5),IF(OR(E95=$E$36/$B$5,E95=$I$11-($E$38/$B$5)),E94+$I$11/10,E95+$I$11/10))))))
+F96: Formula: =ROUND(IF(OR(E96=0,E96=$I$11),0,IF(E96<$I$5,-($E$36*E96-0.5*$B$5*((E96)^2)),IF(E96>$I$5,-(($E$36*E96+$E$37*(E96-$I$5))-(0.5*$B$5*((E96)^2))),-($E$36*$I$5-(0.5*$B$5*(($I$5)^2)))))),2)
+G98: Formula: .
+C109: Formula: Step 2a - Find the equation for M, as x changes. (Note that equation ends when x = L)
+C112: Formula: M*max +
+D112: Formula: =MAX(F83:F105)
+E112: Formula: kNm
+C113: Formula: M*max -
+D113: Formula: =MIN(F83:F105)
+E113: Formula: kNm
+C119: Formula: Step 3a - Find the equation for "deflection", as x changes. (Note that equation ends when x = L)
+G121: Formula: Note#01, we have to conert "EI" value in (Kn-m2) as this value is in (N-mm2)
+G122: Formula: s0, devide "EI" value by (1000^3) in calculations
+D123: Formula: x
+E123: Formula: δ
+D124: Formula: (m)
+E124: Formula: (mm)
+G124: Formula: We also multiply number by j2 & by 1000 to convert in (mm)
+C125: Formula: x1
+D125: Formula: =E83
+E125: Formula: =(D125/(24*(B$9/1000^3))*((4*E$36*(D125^2))-(B$5*(D125^3))+(B$5*(I$5^3))-(4*E$36*(I$5^2))))*1000*N$5
+C126: Formula: x2
+D126: Formula: =E84
+E126: Formula: =(D126/(24*(B$9/1000^3))*((4*E$36*(D126^2))-(B$5*(D126^3))+(B$5*(I$5^3))-(4*E$36*(I$5^2))))*1000*N$5
+C127: Formula: x3
+D127: Formula: =E85
+E127: Formula: =(D127/(24*(B$9/1000^3))*((4*E$36*(D127^2))-(B$5*(D127^3))+(B$5*(I$5^3))-(4*E$36*(I$5^2))))*1000*N$5
+C128: Formula: x4
+D128: Formula: =E86
+E128: Formula: =(D128/(24*(B$9/1000^3))*((4*E$36*(D128^2))-(B$5*(D128^3))+(B$5*(I$5^3))-(4*E$36*(I$5^2))))*1000*N$5
+C129: Formula: x5
+D129: Formula: =E87
+E129: Formula: =(D129/(24*(B$9/1000^3))*((4*E$36*(D129^2))-(B$5*(D129^3))+(B$5*(I$5^3))-(4*E$36*(I$5^2))))*1000*N$5
+C130: Formula: x6
+D130: Formula: =E88
+E130: Formula: =(D130/(24*(B$9/1000^3))*((4*E$36*(D130^2))-(B$5*(D130^3))+(B$5*(I$5^3))-(4*E$36*(I$5^2))))*1000*N$5
+C131: Formula: x7
+D131: Formula: =E89
+E131: Formula: =(D131/(24*(B$9/1000^3))*((4*E$36*(D131^2))-(B$5*(D131^3))+(B$5*(I$5^3))-(4*E$36*(I$5^2))))*1000*N$5
+C132: Formula: x8
+D132: Formula: =E90
+E132: Formula: =(D132/(24*(B$9/1000^3))*((4*E$36*(D132^2))-(B$5*(D132^3))+(B$5*(I$5^3))-(4*E$36*(I$5^2))))*1000*N$5
+C133: Formula: x9
+D133: Formula: =E91
+E133: Formula: =(D133/(24*(B$9/1000^3))*((4*E$36*(D133^2))-(B$5*(D133^3))+(B$5*(I$5^3))-(4*E$36*(I$5^2))))*1000*N$5
+C134: Formula: x10
+D134: Formula: =E92
+E134: Formula: =(D134/(24*(B$9/1000^3))*((4*E$36*(D134^2))-(B$5*(D134^3))+(B$5*(I$5^3))-(4*E$36*(I$5^2))))*1000*N$5
+C135: Formula: x11
+D135: Formula: =E93
+E135: Formula: =(D135/(24*(B$9/1000^3))*((4*E$36*(D135^2))-(B$5*(D135^3))+(B$5*(I$5^3))-(4*E$36*(I$5^2))))*1000*N$5
+C136: Formula: x12
+D136: Formula: =E94
+E136: Formula: =(D136/(24*(B$9/1000^3))*((4*E$36*(D136^2))-(B$5*(D136^3))+(B$5*(I$5^3))-(4*E$36*(I$5^2))))*1000*N$5
+C137: Formula: x13
+D137: Formula: =E95
+E137: Formula: =(((E$36*D137/6)*(D137^2-I$5^2))+((E$37*D137/6)*((D137^2)-(3*I$5*D137)+(3*I$5^2)))-(E$37*(I$5^3)/6)-((B$5*D137/24)*((D137^3)-(I$5^3))))/(B$9/1000^3)*1000*N$5
+C138: Formula: x14
+D138: Formula: =E96
+E138: Formula: =(((E$36*D138/6)*(D138^2-I$5^2))+((E$37*D138/6)*((D138^2)-(3*I$5*D138)+(3*I$5^2)))-(E$37*(I$5^3)/6)-((B$5*D138/24)*((D138^3)-(I$5^3))))/(B$9/1000^3)*1000*N$5
+C139: Formula: x15
+D139: Formula: =E97
+E139: Formula: =(((E$36*D139/6)*(D139^2-I$5^2))+((E$37*D139/6)*((D139^2)-(3*I$5*D139)+(3*I$5^2)))-(E$37*(I$5^3)/6)-((B$5*D139/24)*((D139^3)-(I$5^3))))/(B$9/1000^3)*1000*N$5
+C140: Formula: x16
+D140: Formula: =E98
+E140: Formula: =(((E$36*D140/6)*(D140^2-I$5^2))+((E$37*D140/6)*((D140^2)-(3*I$5*D140)+(3*I$5^2)))-(E$37*(I$5^3)/6)-((B$5*D140/24)*((D140^3)-(I$5^3))))/(B$9/1000^3)*1000*N$5
+C141: Formula: x17
+D141: Formula: =E99
+E141: Formula: =(((E$36*D141/6)*(D141^2-I$5^2))+((E$37*D141/6)*((D141^2)-(3*I$5*D141)+(3*I$5^2)))-(E$37*(I$5^3)/6)-((B$5*D141/24)*((D141^3)-(I$5^3))))/(B$9/1000^3)*1000*N$5
+C142: Formula: x18
+D142: Formula: =E100
+E142: Formula: =(((E$36*D142/6)*(D142^2-I$5^2))+((E$37*D142/6)*((D142^2)-(3*I$5*D142)+(3*I$5^2)))-(E$37*(I$5^3)/6)-((B$5*D142/24)*((D142^3)-(I$5^3))))/(B$9/1000^3)*1000*N$5
+C143: Formula: x19
+D143: Formula: =E101
+E143: Formula: =(((E$36*D143/6)*(D143^2-I$5^2))+((E$37*D143/6)*((D143^2)-(3*I$5*D143)+(3*I$5^2)))-(E$37*(I$5^3)/6)-((B$5*D143/24)*((D143^3)-(I$5^3))))/(B$9/1000^3)*1000*N$5
+C144: Formula: x20
+D144: Formula: =E102
+E144: Formula: =(((E$36*D144/6)*(D144^2-I$5^2))+((E$37*D144/6)*((D144^2)-(3*I$5*D144)+(3*I$5^2)))-(E$37*(I$5^3)/6)-((B$5*D144/24)*((D144^3)-(I$5^3))))/(B$9/1000^3)*1000*N$5
+C145: Formula: x21
+D145: Formula: =E103
+E145: Formula: =(((E$36*D145/6)*(D145^2-I$5^2))+((E$37*D145/6)*((D145^2)-(3*I$5*D145)+(3*I$5^2)))-(E$37*(I$5^3)/6)-((B$5*D145/24)*((D145^3)-(I$5^3))))/(B$9/1000^3)*1000*N$5
+C146: Formula: x22
+D146: Formula: =E104
+E146: Formula: =(((E$36*D146/6)*(D146^2-I$5^2))+((E$37*D146/6)*((D146^2)-(3*I$5*D146)+(3*I$5^2)))-(E$37*(I$5^3)/6)-((B$5*D146/24)*((D146^3)-(I$5^3))))/(B$9/1000^3)*1000*N$5
+C147: Formula: x23
+D147: Formula: =E105
+E147: Formula: =(((E$36*D147/6)*(D147^2-I$5^2))+((E$37*D147/6)*((D147^2)-(3*I$5*D147)+(3*I$5^2)))-(E$37*(I$5^3)/6)-((B$5*D147/24)*((D147^3)-(I$5^3))))/(B$9/1000^3)*1000*N$5
+AD160: Formula:  
